@@ -16,8 +16,8 @@ export const projectData = [
       "JWT",
       "bKash/Nagad APIs",
     ],
-    demo: "https://beta.astronomypathshala.com/",
-    repo: "",
+    demo: "https://public-website-phi-ten.vercel.app/",
+    repo: "https://github.com/Nayem-khan1/public-website.git",
     overview:
       "Astronomy Pathshala is planned as Bangladesh's primary digital astronomy education platform, combining public branding, course delivery, community engagement, and scalable learning operations for students, parents, instructors, and administrators.",
     highlights: [
