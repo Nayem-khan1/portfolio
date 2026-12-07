@@ -3,7 +3,7 @@ import { Link } from "react-router";
 
 const ProjectCard = ({ src, title, description, live, github, slug }) => {
   return (
-    <div className="relative overflow-hidden rounded-lg shadow-lg border border-[#2A0E61]">
+    <div className="relative flex flex-col overflow-hidden rounded-lg shadow-lg border border-[#2A0E61]">
       <img
         src={src}
         alt={title}
@@ -17,7 +17,7 @@ const ProjectCard = ({ src, title, description, live, github, slug }) => {
         <p className="mt-2 text-gray-300">{description}</p>
       </div>
 
-      <div className="flex flex-wrap gap-4 px-4 pb-4 items-center">
+      <div className="mt-auto flex flex-wrap gap-4 px-4 pb-4 items-center">
         {live ? (
           <a
             href={live}
