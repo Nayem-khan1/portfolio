@@ -52,7 +52,7 @@ const ProjectDetails = () => {
         <img
           src={project.image}
           alt={project.title}
-          className="w-full max-h-[450px] object-cover rounded-xl border border-gray-700 shadow-lg mb-10"
+          className="aspect-video w-full max-h-[450px] bg-[#08091a] object-contain rounded-xl border border-gray-700 shadow-lg mb-10"
         />
 
         <div className="text-gray-300 text-lg leading-relaxed space-y-6">

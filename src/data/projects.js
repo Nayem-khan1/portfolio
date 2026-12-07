@@ -43,6 +43,24 @@ export const projectData = [
     ],
   },
   {
+    title: "ReWire - Bad Habit Recovery",
+    slug: "rewire-bad-habit-recovery",
+    description:
+      "Built ReWire, a private habit recovery app that helps users manage urges, track progress, and build healthier routines.",
+    image: "/image/projects/rewire-app-icon.png",
+    tech: ["React Native CLI", "React Native", "Android"],
+    demo: "https://play.google.com/store/apps/details?id=com.badhabitrecovery",
+    overview:
+      "ReWire supports users working to change unwanted habits with practical tools for urges, progress tracking, slip reflection, and healthier replacements. The app works without an account, and its listing states that user data stays on the device.",
+    highlights: [
+      "SOS flow with guided urge-management techniques and a live timer.",
+      "Habit streak clocks, milestones, and progress insights.",
+      "Slip reviews that help users identify triggers and plan next steps.",
+      "Replacement activities and daily checklists for building healthier routines.",
+      "Optional app lock and data export, with no account or sign-up required.",
+    ],
+  },
+  {
     title: "Full-featured Clothing E-commerce Platform",
     slug: "clothing-ecommerce-platform",
     description:

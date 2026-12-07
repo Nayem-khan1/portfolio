@@ -7,9 +7,9 @@ const ProjectCard = ({ src, title, description, live, github, slug }) => {
       <img
         src={src}
         alt={title}
-        width={1000}
-        height={1000}
-        className="w-full object-contain"
+        width={1920}
+        height={1080}
+        className="aspect-video w-full bg-[#08091a] object-contain"
       />
 
       <div className="relative p-4">
